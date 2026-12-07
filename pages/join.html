@@ -1,0 +1,107 @@
+<!DOCTYPE html>
+<html lang="he" dir="rtl">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>הצטרפות | סטודיו בלב</title>
+  <link rel="icon" href="../favicon.ico">
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Heebo:wght@400;500;800;900&display=swap">
+  <link rel="stylesheet" href="../css/style.css">
+  <link rel="stylesheet" href="../css/join.css">
+</head>
+<body>
+
+  <header class="site-header">
+    <a class="logo" href="../index.html">
+      <img src="../images/logo.jpg" alt="" width="36" height="36">
+      <span>סטודיו בלב</span>
+    </a>
+    <nav class="main-nav">
+      <ul>
+        <li><a href="../index.html">בית</a></li>
+        <li><a href="about.html">אודות</a></li>
+        <li><a href="classes.html">חוגים</a></li>
+        <li><a href="shop.html">חנות</a></li>
+        <li><a href="join.html" class="nav-cta">הצטרפות</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <main>
+    <section class="page-title">
+      <h1>יום ניסיון חינם</h1>
+      <p>ממלאים פרטים, בוחרים מועד, ומגיעים. בלי התחייבות.</p>
+    </section>
+
+    <section class="content">
+      <h2>הזמנת יום ניסיון חינם</h2>
+      <form action="thanks.html" method="get">
+
+        <fieldset>
+          <legend>פרטים אישיים</legend>
+          <label for="full-name">שם מלא</label>
+          <input type="text" id="full-name" name="full-name" required minlength="2" placeholder="לדוגמה: נועה כהן">
+
+          <label for="email">אימייל</label>
+          <input type="email" id="email" name="email" required placeholder="Studio@Balev.com">
+
+          <label for="phone">טלפון</label>
+          <input type="tel" id="phone" name="phone" required pattern="05[0-9]{8}" placeholder="0504117464">
+
+          <label for="age">גיל</label>
+          <input type="number" id="age" name="age" min="16" max="90" required>
+        </fieldset>
+
+        <fieldset>
+          <legend>פרטי הביקור</legend>
+          <label for="visit-date">תאריך מועדף</label>
+          <input type="date" id="visit-date" name="visit-date" required>
+
+          <label for="visit-time">שעה מועדפת</label>
+          <input type="time" id="visit-time" name="visit-time">
+
+          <label for="class-type">חוג שמעניין אותך</label>
+          <select id="class-type" name="class-type">
+            <option value="">לא משנה</option>
+            <option value="spinning">ספינינג</option>
+            <option value="yoga">יוגה</option>
+            <option value="trx">TRX</option>
+            <option value="strength">אימון כוח</option>
+          </select>
+
+          <p class="group-label">רמת ניסיון</p>
+          <div class="options">
+            <label><input type="radio" name="level" value="beginner" checked> מתחיל/ה</label>
+            <label><input type="radio" name="level" value="medium"> בינוני/ת</label>
+            <label><input type="radio" name="level" value="advanced"> מתקדם/ת</label>
+          </div>
+
+          <label for="goal">מה המטרה שלך?</label>
+          <textarea id="goal" name="goal" rows="4" placeholder="ספרי לנו בכמה מילים"></textarea>
+        </fieldset>
+
+        <label class="agree">
+          <input type="checkbox" name="agree" required> אני מאשר/ת קבלת הודעות לגבי יום הניסיון
+        </label>
+
+        <div class="form-buttons">
+          <button type="submit" class="btn">שליחה</button>
+          <button type="reset" class="btn-secondary">איפוס</button>
+        </div>
+      </form>
+
+      <p class="contact-line">מעדיפים לדבר? <a class="text-link" href="tel:+972504117464">050-4117464</a> או <a class="text-link" href="mailto:hello@ironpulse.example">stude@Balev.org.il</a></p>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <p> 2026 סטודיו בלב. כל הזכויות שמורות.</p>
+    <ul>
+      <li><a href="about.html">אודות</a></li>
+      <li><a href="join.html">צור קשר</a></li>
+      <li><a href="https://maps.google.com" target="_blank" rel="noopener">מפה והגעה</a></li>
+    </ul>
+  </footer>
+
+</body>
+</html>

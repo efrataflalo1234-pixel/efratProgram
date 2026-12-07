@@ -1,0 +1,38 @@
+/* ===== אודות ===== */
+.story { display: flex; gap: 3rem; align-items: center; }
+.story article { flex: 1 1 50%; }
+.story p { margin-bottom: 1rem; max-width: 55ch; }
+.story video { flex: 1 1 45%; width: 45%; border-radius: var(--radius); background: var(--ink-soft); }
+
+.values { background: var(--white); }
+.values ul { display: grid; grid-template-columns: repeat(2, 1fr); gap: 1rem 2rem; }
+.values li { padding: 1rem 1.4rem; background: var(--sand); border-radius: var(--radius); border-right: 4px solid var(--coral); font-weight: 500; }
+.values li:nth-child(even) { border-right-color: var(--ink); }
+
+/* המאמנים: 3 עיגולים קטנים אחד ליד השני */
+.team .card-grid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 1.5rem;
+  max-width: 800px;
+  margin: 0 auto;
+}
+.team .card { background: transparent; text-align: center; overflow: visible; }
+.team .card:hover { outline: none; }
+.team .card img {
+  width: 100%;
+  max-width: 180px;
+  height: auto;
+  aspect-ratio: 1 / 1;
+  margin: 0 auto 0.8rem;
+  border-radius: 50%;
+  object-fit: cover;
+}
+.team .card-body { padding: 0; }
+
+@media (max-width: 768px) {
+  .story { flex-direction: column; }
+  .story video { width: 100%; }
+  .values ul { grid-template-columns: 1fr; }
+  .team .card-grid { grid-template-columns: repeat(3, 1fr); gap: 0.8rem; }
+}

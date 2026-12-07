@@ -1,0 +1,88 @@
+/* ===== עיצוב ייעודי לדף הבית ===== */
+
+/* ----- Hero ----- */
+.hero {
+  position: relative;
+  min-height: 80vh;
+  display: flex;
+  align-items: center;
+  padding: 0 5%;
+  color: var(--white);
+  background:
+    linear-gradient(to left, rgba(27, 36, 48, 0.9) 35%, rgba(27, 36, 48, 0.35)),
+    url("../images/hero.jpg") center / cover no-repeat,
+    var(--ink-soft);
+}
+
+.hero-text { width: 55%; }
+
+.hero h1 {
+  font-size: clamp(2.4rem, 6vw, 4.5rem);
+  font-weight: 900;
+  line-height: 1.1;
+  margin-bottom: 1rem;
+  animation: slide-in 0.9s ease-out both;
+}
+
+.hero p { font-size: 1.2rem; margin-bottom: 2rem; max-width: 34ch; }
+
+.hero-badge {
+  position: absolute;
+  bottom: 8%;
+  left: 5%;
+  background: var(--coral);
+  padding: 0.7rem 1.6rem;
+  border-radius: 999px;
+  font-weight: 800;
+}
+
+@keyframes slide-in {
+  from { opacity: 0; transform: translateX(40px); }
+  to   { opacity: 1; transform: translateX(0); }
+}
+
+/* ----- Features ----- */
+.features, .schedule { padding: 5rem 5%; }
+.features h2, .schedule h2 { font-size: 2rem; font-weight: 900; margin-bottom: 2rem; }
+
+.feature-list {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 2rem;
+}
+
+.feature-list li { border-top: 4px solid var(--ink); padding-top: 1rem; }
+.feature-list li:nth-child(2) { border-top-color: var(--coral); }
+.feature-list h3 { font-size: 1.3rem; margin-bottom: 0.4rem; }
+
+/* ----- Schedule ----- */
+.schedule { background: var(--white); }
+
+.schedule-list {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 1rem;
+  margin-bottom: 1.5rem;
+}
+
+.schedule-list li {
+  flex: 1 1 20%;
+  padding: 1.3rem 1.6rem;
+  background: var(--sand);
+  border-right: 4px solid var(--coral);
+  border-radius: var(--radius);
+}
+.schedule-list li:hover { background: var(--ink); color: var(--white); }
+.schedule-list strong { display: block; font-size: 1.5rem; }
+
+/* ----- Responsive ----- */
+@media (max-width: 768px) {
+  .hero { min-height: 70vh; }
+  .hero-text { width: 100%; }
+  .feature-list { grid-template-columns: 1fr; }
+  .schedule-list li { flex-basis: 45%; }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .hero h1 { animation: none; }
+}

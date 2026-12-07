@@ -1,0 +1,7 @@
+/* ===== חנות ===== */
+.card-body .meta {
+  margin-top: 0.6rem;
+  font-size: 1.3rem;
+  font-weight: 900;
+}
+.card-body .meta::before { content: "מחיר: "; font-size: 0.9rem; font-weight: 400; }
