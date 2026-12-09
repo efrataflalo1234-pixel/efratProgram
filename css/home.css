@@ -66,7 +66,7 @@
 }
 
 .schedule-list li {
-  flex: 1 1 20%;
+  flex: 1 1 28%;
   padding: 1.3rem 1.6rem;
   background: var(--sand);
   border-right: 4px solid var(--coral);
@@ -74,7 +74,8 @@
 }
 .schedule-list li:hover { background: var(--ink); color: var(--white); }
 .schedule-list strong { display: block; font-size: 1.5rem; }
-
+.schedule-list span { display: block; font-size: 0.9rem; opacity: 0.75; }
+.schedule-note { margin-bottom: 1.5rem; font-weight: 500; }
 /* ----- Responsive ----- */
 @media (max-width: 768px) {
   .hero { min-height: 70vh; }
